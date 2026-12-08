@@ -1,0 +1,39 @@
+
+name: hadirku_absensi
+description: Aplikasi Absensi Mahasiswa Berbasis QR Dinamis dan Geofence
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Supabase
+  supabase_flutter: ^2.0.0
+
+  # QR Code
+  mobile_scanner: ^6.0.2
+  qr_flutter: ^4.1.0
+
+  # Geofence dan lokasi
+  geolocator: ^14.1.2
+
+  # Format tanggal
+  intl: ^0.20.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/
